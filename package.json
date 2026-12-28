@@ -1,0 +1,35 @@
+{
+  "name": "leitweg-id-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency German e-invoicing validator for Leitweg-ID (XRechnung 3.0.2 BT-10, ISO/IEC 7064 Mod-97-10), German USt-IdNr (VAT ID), and SEPA IBAN (ISO 13616) in JavaScript (ESM) and Python 3.",
+  "type": "module",
+  "main": "./js/leitweg.mjs",
+  "exports": {
+    ".": "./js/leitweg.mjs"
+  },
+  "bin": {
+    "leitweg-check": "./bin/leitweg-check.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:py": "python3 -m unittest discover -s tests -v",
+    "test:all": "node --test tests/*.test.mjs && python3 -m unittest discover -s tests -v"
+  },
+  "keywords": [
+    "zugferd",
+    "xrechnung",
+    "e-rechnung",
+    "en16931",
+    "factur-x",
+    "leitweg-id",
+    "einvoice",
+    "pdfa3",
+    "germany",
+    "b2b-invoicing"
+  ],
+  "author": "ClearSpec Software <support@zugferdbatch.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
